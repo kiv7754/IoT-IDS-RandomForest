@@ -1,0 +1,39 @@
+# Môi trường ảo & cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dữ liệu gốc & dữ liệu đã xử lý dung lượng lớn
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+*.7z
+*.parquet
+
+# Mô hình & artifact dung lượng lớn
+research/artifacts/
+*.joblib
+*.pkl
+*.h5
+
+# Tài liệu tham khảo, báo cáo, ghi chú nội bộ & file tạm Office
+PROJECT_CONTEXT.md
+references/
+report/
+research/docs/
+research/src/build_notebooks.py
+research/src/build_presentation.py
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/

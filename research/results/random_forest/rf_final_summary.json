@@ -1,0 +1,143 @@
+{
+  "timestamp": "2026-12-19T18:01:41",
+  "environment": {
+    "python": "3.15.2",
+    "os": "Windows-11-10.0.22621-SP0",
+    "cpu_threads_total": 12,
+    "n_jobs_used": 4,
+    "ram_total_gb": 19.71,
+    "process_rss_before_mb": 2354.14,
+    "process_rss_after_mb": 3018.72,
+    "scikit_learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "random_state": 42,
+  "best_params": {
+    "n_estimators": 100,
+    "max_depth": 25,
+    "min_samples_leaf": 1,
+    "max_features": 0.3,
+    "class_weight": null
+  },
+  "stratified_cv_dev": {
+    "n_splits": 3,
+    "Accuracy_mean": 0.789,
+    "Accuracy_std": 0.0007,
+    "Macro_F1_mean": 0.6191,
+    "Macro_F1_std": 0.0036,
+    "Weighted_F1_mean": 0.7811,
+    "Weighted_F1_std": 0.0009,
+    "folds": [
+      {
+        "Fold": 1,
+        "Accuracy": 0.7888,
+        "Macro_F1": 0.6198,
+        "Weighted_F1": 0.7808,
+        "Train_Time_Sec": 9.12
+      },
+      {
+        "Fold": 2,
+        "Accuracy": 0.7885,
+        "Macro_F1": 0.6152,
+        "Weighted_F1": 0.7804,
+        "Train_Time_Sec": 8.77
+      },
+      {
+        "Fold": 3,
+        "Accuracy": 0.7898,
+        "Macro_F1": 0.6222,
+        "Weighted_F1": 0.7821,
+        "Train_Time_Sec": 8.55
+      }
+    ]
+  },
+  "final_tuned_train_accuracy": 0.8908,
+  "final_tuned_train_macro_f1": 0.9296,
+  "final_tuned_val_metrics": {
+    "Accuracy": 0.7876013309810402,
+    "Macro_Precision": 0.667902718451854,
+    "Macro_Recall": 0.6058233000624123,
+    "Macro_F1": 0.6185964297881962,
+    "Weighted_Precision": 0.7852635820255649,
+    "Weighted_Recall": 0.7876013309810402,
+    "Weighted_F1": 0.779581401684002
+  },
+  "final_tuned_test_multiclass": {
+    "Accuracy": 0.7890411448376896,
+    "Macro_Precision": 0.6810525470648382,
+    "Macro_Recall": 0.613632135833858,
+    "Macro_F1": 0.6273114156633036,
+    "Weighted_Precision": 0.7877307544808974,
+    "Weighted_Recall": 0.7890411448376896,
+    "Weighted_F1": 0.7819479672051354
+  },
+  "final_tuned_test_group_accuracy": 0.8518,
+  "final_tuned_test_group_macro_f1": 0.7043,
+  "final_tuned_test_binary": {
+    "Binary_Accuracy": 0.9863326961213442,
+    "Detection_Rate_Recall_Attack": 0.9888447236825234,
+    "False_Positive_Rate_FPR": 0.11304347826086956,
+    "Binary_Precision_Attack": 0.9971185814554858,
+    "Binary_F1_Attack": 0.9929644174261724,
+    "TN_Benign_Correct": 1224,
+    "FP_False_Alarm": 156,
+    "FN_Missed_Attack": 609,
+    "TP_Attack_Detected": 53984
+  },
+  "final_tuned_test_errors": {
+    "Total_Samples": 55973,
+    "Total_Errors": 11808,
+    "Attack_Detected_Wrong_Type": 11043,
+    "Attack_Detected_Wrong_Type_Pct": 19.7292,
+    "Missed_Attack_As_Benign": 609,
+    "Missed_Attack_As_Benign_Pct": 1.088,
+    "False_Alarm_Benign_As_Attack": 156,
+    "False_Alarm_Benign_As_Attack_Pct": 0.2787
+  },
+  "final_tuned_timing": {
+    "train_time_sec": 10.73,
+    "inference_test": {
+      "n_samples": 55973,
+      "n_repeats": 5,
+      "mean_sec": 0.7338,
+      "std_sec": 0.0235,
+      "ms_per_1000_samples": 13.1097,
+      "samples_per_sec": 76279.4
+    },
+    "model_size_mb": 43.78
+  },
+  "baseline_test_multiclass": {
+    "Accuracy": 0.7793757704607579,
+    "Macro_Precision": 0.6737302338226225,
+    "Macro_Recall": 0.6132617488939035,
+    "Macro_F1": 0.6266790048200961,
+    "Weighted_Precision": 0.7764933520713024,
+    "Weighted_Recall": 0.7793757704607579,
+    "Weighted_F1": 0.7739323473867731
+  },
+  "baseline_test_binary": {
+    "Binary_Accuracy": 0.9862790988512319,
+    "Detection_Rate_Recall_Attack": 0.9886981847489605,
+    "False_Positive_Rate_FPR": 0.10942028985507246,
+    "Binary_Precision_Attack": 0.9972102647477229,
+    "Binary_F1_Attack": 0.9929359823399558,
+    "TN_Benign_Correct": 1229,
+    "FP_False_Alarm": 151,
+    "FN_Missed_Attack": 617,
+    "TP_Attack_Detected": 53976
+  },
+  "baseline_timing": {
+    "train_time_sec": 8.04,
+    "inference_test": {
+      "n_samples": 55973,
+      "n_repeats": 5,
+      "mean_sec": 0.8094,
+      "std_sec": 0.0132,
+      "ms_per_1000_samples": 14.4607,
+      "samples_per_sec": 69152.9
+    },
+    "model_size_mb": 85.51
+  },
+  "model_reload_verified": true
+}

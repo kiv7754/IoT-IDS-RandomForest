@@ -1,0 +1,4 @@
+﻿n_estimators,max_depth,min_samples_leaf,max_features,class_weight,Train_Accuracy,Train_Macro_F1,Val_Accuracy,Val_Macro_F1,Val_Weighted_F1,Overfit_Gap_F1,Val_Binary_DR,Val_Binary_FPR,Train_Time_Sec,Val_Pred_Time_Sec,Experiment,class_weight_label
+100,,1,sqrt,,0.947,0.9774,0.7784,0.6074,0.7721,0.37,0.9875,0.1105,9.02,0.639,E1_Baseline,None
+100,,1,sqrt,balanced,0.9146,0.9628,0.7727,0.6066,0.7703,0.3562,0.9898,0.1513,7.31,0.686,E2_class_weight_balanced,balanced
+100,,1,sqrt,balanced_subsample,0.9471,0.9779,0.7761,0.6051,0.7709,0.3728,0.9866,0.106,17.4,1.42,E2_class_weight_balanced_subsample,balanced_subsample

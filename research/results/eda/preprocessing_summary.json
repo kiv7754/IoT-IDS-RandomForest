@@ -1,0 +1,359 @@
+{
+  "initial_sampled_rows": 390013,
+  "inf_cells_found": 16,
+  "invalid_rows_dropped": 16,
+  "after_invalid_drop": 389997,
+  "exact_duplicates_dropped": 67283,
+  "after_exact_dup_drop": 322714,
+  "label_conflict_rows_dropped": 26505,
+  "after_conflict_drop": 296209,
+  "float32_check": {
+    "dup_before_float32": 0,
+    "dup_after_float32": 94,
+    "extra_dups_from_float32": 94,
+    "inf_generated_by_float32": 0,
+    "max_abs_conversion_error": 1.7777777761220932,
+    "max_rel_conversion_error": 5.9527885769434964e-08
+  },
+  "after_float32_dedup": 296115,
+  "final_clean_rows": 279864,
+  "num_classes": 34,
+  "constant_features": [],
+  "splits": {
+    "train_rows": 179112,
+    "val_rows": 44779,
+    "test_rows": 55973,
+    "overlap_train_val": 0,
+    "overlap_train_test": 0,
+    "overlap_val_test": 0
+  },
+  "class_distribution": [
+    {
+      "Class_ID": 0,
+      "Label": "BACKDOOR_MALWARE",
+      "Group": "Web-based",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 1,
+      "Label": "BENIGN",
+      "Group": "BENIGN",
+      "Total": 6902,
+      "Train": 4418,
+      "Validation": 1104,
+      "Test": 1380
+    },
+    {
+      "Class_ID": 2,
+      "Label": "BROWSERHIJACKING",
+      "Group": "Web-based",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 3,
+      "Label": "COMMANDINJECTION",
+      "Group": "Web-based",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 4,
+      "Label": "DDOS-ACK_FRAGMENTATION",
+      "Group": "DDoS",
+      "Total": 1791,
+      "Train": 1147,
+      "Validation": 286,
+      "Test": 358
+    },
+    {
+      "Class_ID": 5,
+      "Label": "DDOS-HTTP_FLOOD",
+      "Group": "DDoS",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 6,
+      "Label": "DDOS-ICMP_FLOOD",
+      "Group": "DDoS",
+      "Total": 40869,
+      "Train": 26156,
+      "Validation": 6539,
+      "Test": 8174
+    },
+    {
+      "Class_ID": 7,
+      "Label": "DDOS-ICMP_FRAGMENTATION",
+      "Group": "DDoS",
+      "Total": 2843,
+      "Train": 1819,
+      "Validation": 455,
+      "Test": 569
+    },
+    {
+      "Class_ID": 8,
+      "Label": "DDOS-PSHACK_FLOOD",
+      "Group": "DDoS",
+      "Total": 25736,
+      "Train": 16471,
+      "Validation": 4118,
+      "Test": 5147
+    },
+    {
+      "Class_ID": 9,
+      "Label": "DDOS-RSTFINFLOOD",
+      "Group": "DDoS",
+      "Total": 25423,
+      "Train": 16270,
+      "Validation": 4068,
+      "Test": 5085
+    },
+    {
+      "Class_ID": 10,
+      "Label": "DDOS-SLOWLORIS",
+      "Group": "DDoS",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 11,
+      "Label": "DDOS-SYNONYMOUSIP_FLOOD",
+      "Group": "DDoS",
+      "Total": 19131,
+      "Train": 12244,
+      "Validation": 3061,
+      "Test": 3826
+    },
+    {
+      "Class_ID": 12,
+      "Label": "DDOS-SYN_FLOOD",
+      "Group": "DDoS",
+      "Total": 22585,
+      "Train": 14454,
+      "Validation": 3614,
+      "Test": 4517
+    },
+    {
+      "Class_ID": 13,
+      "Label": "DDOS-TCP_FLOOD",
+      "Group": "DDoS",
+      "Total": 24050,
+      "Train": 15392,
+      "Validation": 3848,
+      "Test": 4810
+    },
+    {
+      "Class_ID": 14,
+      "Label": "DDOS-UDP_FLOOD",
+      "Group": "DDoS",
+      "Total": 31754,
+      "Train": 20322,
+      "Validation": 5081,
+      "Test": 6351
+    },
+    {
+      "Class_ID": 15,
+      "Label": "DDOS-UDP_FRAGMENTATION",
+      "Group": "DDoS",
+      "Total": 1805,
+      "Train": 1155,
+      "Validation": 289,
+      "Test": 361
+    },
+    {
+      "Class_ID": 16,
+      "Label": "DICTIONARYBRUTEFORCE",
+      "Group": "Brute Force",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 17,
+      "Label": "DNS_SPOOFING",
+      "Group": "Spoofing",
+      "Total": 1126,
+      "Train": 721,
+      "Validation": 180,
+      "Test": 225
+    },
+    {
+      "Class_ID": 18,
+      "Label": "DOS-HTTP_FLOOD",
+      "Group": "DoS",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 19,
+      "Label": "DOS-SYN_FLOOD",
+      "Group": "DoS",
+      "Total": 12017,
+      "Train": 7690,
+      "Validation": 1923,
+      "Test": 2404
+    },
+    {
+      "Class_ID": 20,
+      "Label": "DOS-TCP_FLOOD",
+      "Group": "DoS",
+      "Total": 14661,
+      "Train": 9383,
+      "Validation": 2346,
+      "Test": 2932
+    },
+    {
+      "Class_ID": 21,
+      "Label": "DOS-UDP_FLOOD",
+      "Group": "DoS",
+      "Total": 20858,
+      "Train": 13349,
+      "Validation": 3337,
+      "Test": 4172
+    },
+    {
+      "Class_ID": 22,
+      "Label": "MIRAI-GREETH_FLOOD",
+      "Group": "Mirai",
+      "Total": 6232,
+      "Train": 3989,
+      "Validation": 997,
+      "Test": 1246
+    },
+    {
+      "Class_ID": 23,
+      "Label": "MIRAI-GREIP_FLOOD",
+      "Group": "Mirai",
+      "Total": 4724,
+      "Train": 3023,
+      "Validation": 756,
+      "Test": 945
+    },
+    {
+      "Class_ID": 24,
+      "Label": "MIRAI-UDPPLAIN",
+      "Group": "Mirai",
+      "Total": 5598,
+      "Train": 3582,
+      "Validation": 896,
+      "Test": 1120
+    },
+    {
+      "Class_ID": 25,
+      "Label": "MITM-ARPSPOOFING",
+      "Group": "Spoofing",
+      "Total": 1933,
+      "Train": 1237,
+      "Validation": 309,
+      "Test": 387
+    },
+    {
+      "Class_ID": 26,
+      "Label": "RECON-HOSTDISCOVERY",
+      "Group": "Recon",
+      "Total": 845,
+      "Train": 541,
+      "Validation": 135,
+      "Test": 169
+    },
+    {
+      "Class_ID": 27,
+      "Label": "RECON-OSSCAN",
+      "Group": "Recon",
+      "Total": 617,
+      "Train": 395,
+      "Validation": 99,
+      "Test": 123
+    },
+    {
+      "Class_ID": 28,
+      "Label": "RECON-PINGSWEEP",
+      "Group": "Recon",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 29,
+      "Label": "RECON-PORTSCAN",
+      "Group": "Recon",
+      "Total": 517,
+      "Train": 331,
+      "Validation": 83,
+      "Test": 103
+    },
+    {
+      "Class_ID": 30,
+      "Label": "SQLINJECTION",
+      "Group": "Web-based",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 31,
+      "Label": "UPLOADING_ATTACK",
+      "Group": "Web-based",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    },
+    {
+      "Class_ID": 32,
+      "Label": "VULNERABILITYSCAN",
+      "Group": "Recon",
+      "Total": 2347,
+      "Train": 1503,
+      "Validation": 375,
+      "Test": 469
+    },
+    {
+      "Class_ID": 33,
+      "Label": "XSS",
+      "Group": "Web-based",
+      "Total": 500,
+      "Train": 320,
+      "Validation": 80,
+      "Test": 100
+    }
+  ],
+  "sampling_time_sec": 94.05,
+  "preprocessing_time_sec": 3.7,
+  "sampling_config": {
+    "strategy": "Stratified sampling proportional to natural CICIoT2023 distribution with minimum floor for rare classes",
+    "target_total": 300000,
+    "min_per_class": 500,
+    "random_state": 42,
+    "scaler_used": false,
+    "scaler_reason": "Random Forest và XGBoost là thuật toán dựa trên cây quyết định, bất biến với phép co giãn đơn điệu."
+  },
+  "environment": {
+    "timestamp": "2026-12-19T15:54:05",
+    "python_version": "3.15.2",
+    "os": "Windows-11-10.0.22621-SP0",
+    "cpu_threads": 12,
+    "ram_total_gb": 19.71,
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0",
+    "joblib": "1.6.0"
+  }
+}

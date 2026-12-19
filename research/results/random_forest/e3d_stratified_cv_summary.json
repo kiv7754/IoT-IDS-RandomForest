@@ -1,0 +1,32 @@
+{
+  "n_splits": 3,
+  "Accuracy_mean": 0.789,
+  "Accuracy_std": 0.0007,
+  "Macro_F1_mean": 0.6191,
+  "Macro_F1_std": 0.0036,
+  "Weighted_F1_mean": 0.7811,
+  "Weighted_F1_std": 0.0009,
+  "folds": [
+    {
+      "Fold": 1,
+      "Accuracy": 0.7888,
+      "Macro_F1": 0.6198,
+      "Weighted_F1": 0.7808,
+      "Train_Time_Sec": 9.12
+    },
+    {
+      "Fold": 2,
+      "Accuracy": 0.7885,
+      "Macro_F1": 0.6152,
+      "Weighted_F1": 0.7804,
+      "Train_Time_Sec": 8.77
+    },
+    {
+      "Fold": 3,
+      "Accuracy": 0.7898,
+      "Macro_F1": 0.6222,
+      "Weighted_F1": 0.7821,
+      "Train_Time_Sec": 8.55
+    }
+  ]
+}
